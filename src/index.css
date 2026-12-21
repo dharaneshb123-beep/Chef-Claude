@@ -1,0 +1,100 @@
+body{
+    font-family: Inter, sans-serif;
+    box-sizing: border-box;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+    border: 0.25rem solid rgb(209, 163, 37);
+    border-radius: 1rem;
+    height: fit-content;
+    padding: 1rem;
+}
+
+.navBar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    gap: 4px;
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.10), 0px 1px 2px 0px rgba(0, 0, 0, 0.06);
+
+
+    img {
+        height: 50px;
+        width: auto;    
+    }
+
+    span {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #333;
+    }
+}
+
+.ingredient-form {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+
+    button {
+        background-color: #141413;
+        color: white;
+        padding: 0.5rem 1rem;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    input {
+        min-width: 200px;
+        flex-grow: 1;
+        max-width: 400px;
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    ::before{
+        content: "+";
+        margin-right: 0.5rem;
+    }
+
+}
+
+.ingredient-list {
+    line-height: 1.6;
+    position: relative;
+    left: 10%;
+}
+
+.box {
+    background-color: #f2e7e7;
+    padding: 0rem  1rem;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.get-recipe {
+    margin-left: 20%;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    background-color: #D17557;
+    color: white;
+    cursor: pointer;
+    width: 140px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.h1-tag {
+    margin-left: 5%;
+}
